@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Fixed Navbar</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav id="navbar">
+      <div class="logo">MyBrand</div>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li>
+          <a href="#" class="open-panel" data-target="aboutPanel">About</a>
+        </li>
+        <li><a href="#">Services</a></li>
+        <li>
+          <a href="#" class="open-panel" data-target="contactPanel">Contact</a>
+        </li>
+      </ul>
+    </nav>
+
+    <section>
+      <h2>Welcome to my landing Page.</h2>
+    </section>
+
+    <div id="overlay" class="overlay"></div>
+
+    <aside id="aboutPanel" class="slide-panel" aria-hidden="true">
+      <button class="panel-close" data-target="aboutPanel" aria-label="Close">
+        ×
+      </button>
+      <h2>About</h2>
+      <p>
+        Hello! I'm Rishi. This landing page demonstrates a fixed navbar with
+        slide-in panels. Built it as my first internship task at skillCraft.
+      </p>
+    </aside>
+
+    <aside id="contactPanel" class="slide-panel" aria-hidden="true">
+      <button class="panel-close" data-target="contactPanel" aria-label="Close">
+        ×
+      </button>
+      <h2>Contact</h2>
+      <div class="contact-info">
+        <p>Email: agrawalrishi@gmail.com</p>
+        <p>Phone: 8368963466</p>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
